@@ -1,0 +1,11 @@
+PASS  No AI use -> no incidents
+PASS  No incidents -> trust equals long-run level
+PASS  Trust bounded in [0, 1] under extreme damage
+PASS  Risk management reduces incidents
+PASS  Decomposition terms sum to mean performance
+PASS  Costless governance cannot reduce performance
+PASS  Fixed seeds reproduce results exactly
+PASS  LHS mechanisms nearly uncorrelated (|r| < 0.15)
+PASS  Shock lowers trust in quarter 21
+
+9/9 tests passed
